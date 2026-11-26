@@ -33,7 +33,7 @@ export function SiteFooter() {
               by
             </span>
             <motion.a
-              href="https://hariharen.site"
+              href="https://hariharen.space"
               target="_blank"
               rel="noopener noreferrer"
               className="font-medium text-primary hover:text-accent transition-colors duration-300 relative touch-manipulation"
